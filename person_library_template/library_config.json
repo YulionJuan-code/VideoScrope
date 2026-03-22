@@ -1,0 +1,75 @@
+{
+  "version": "1.0",
+  "persons": [
+    {
+      "person_id": "person_001",
+      "person_name": "女1",
+      "alias": "待填写",
+      "notes": "待填写",
+      "image_dir": "persons/person_001/images"
+    },
+    {
+      "person_id": "person_002",
+      "person_name": "女2",
+      "alias": "待填写",
+      "notes": "待填写",
+      "image_dir": "persons/person_002/images"
+    },
+    {
+      "person_id": "person_003",
+      "person_name": "男1",
+      "alias": "待填写",
+      "notes": "待填写",
+      "image_dir": "persons/person_003/images"
+    },
+    {
+      "person_id": "person_004",
+      "person_name": "男2",
+      "alias": "待填写",
+      "notes": "待填写",
+      "image_dir": "persons/person_004/images"
+    },
+    {
+      "person_id": "person_005",
+      "person_name": "男3",
+      "alias": "待填写",
+      "notes": "待填写",
+      "image_dir": "persons/person_005/images"
+    },
+    {
+      "person_id": "person_006",
+      "person_name": "男4",
+      "alias": "待填写",
+      "notes": "待填写",
+      "image_dir": "persons/person_006/images"
+    },
+    {
+      "person_id": "person_007",
+      "person_name": "男5",
+      "alias": "待填写",
+      "notes": "待填写",
+      "image_dir": "persons/person_007/images"
+    },
+    {
+      "person_id": "person_008",
+      "person_name": "男6",
+      "alias": "待填写",
+      "notes": "待填写",
+      "image_dir": "persons/person_008/images"
+    },
+    {
+      "person_id": "person_009",
+      "person_name": "男7",
+      "alias": "待填写",
+      "notes": "待填写",
+      "image_dir": "persons/person_009/images"
+    },
+    {
+      "person_id": "person_010",
+      "person_name": "男8",
+      "alias": "待填写",
+      "notes": "待填写",
+      "image_dir": "persons/person_010/images"
+    }
+  ]
+}

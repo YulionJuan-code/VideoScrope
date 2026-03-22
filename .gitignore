@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+*.egg
+
+# Node
+node_modules/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment & Secrets
+.env
+llm_providers.json
+
+# ML Models (too large for git, download separately)
+models/*.onnx
+
+# Runtime generated
+logs/
+output/
+uploads/
+files/
+libraries/
+
+# Claude Code
+.claude/
+
+# Build artifacts
+*.pyc
